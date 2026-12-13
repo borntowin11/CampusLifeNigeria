@@ -7,19 +7,22 @@ A Unity-based 3D campus-life simulation prototype for Android, with a future mul
 - A generated blockout campus scene.
 - A simple third-person player controller.
 - A follow camera.
-- Unity Editor menu command to build the prototype scene.
+- A Unity Editor menu command to build the prototype scene.
 
 This is an early prototype scaffold, not a finished game. It does not yet include online multiplayer, mobile touch controls, account linking, persistent player data, chat, missions, coins, or production-ready art.
 
 ## Recommended Unity setup
 
 1. Install a stable Unity 6 LTS editor using Unity Hub.
-2. Create a project using the **Universal 3D (URP)** template.
-3. Open this repository's folder or copy its \`Assets\` folder into your Unity project's root.
-4. Allow Unity to import and compile the scripts.
-5. In Unity, choose **Campus Life > Build Starter Campus Scene** from the top menu.
-6. Open \`Assets/CampusLife/Scenes/CampusPrototype.unity\` if it is not already open.
-7. Press Play to test the keyboard movement prototype.
+2. Create a new project using the **Universal 3D (URP)** template.
+3. Download this repository as a ZIP, or clone it.
+4. Copy the repository's `Assets/CampusLife` folder into the `Assets` folder of the Unity project you created in step 2.
+5. Allow Unity to import and compile the scripts.
+6. In Unity, choose **Campus Life > Build Starter Campus Scene** from the top menu.
+7. Open `Assets/CampusLife/Scenes/CampusPrototype.unity` if it is not already open.
+8. Press Play to test the keyboard movement prototype.
+
+**Important:** This repository currently contains the starter Assets and documentation, not a complete Unity project. Create the Unity project in Unity Hub first, then copy the Assets folder into it.
 
 ## Controls
 
@@ -32,14 +35,14 @@ The first controller uses Unity's legacy Input Manager for a minimal starter. If
 
 ## Project structure
 
-\`\`\`text
+```text
 Assets/
   CampusLife/
     Scenes/
     Scripts/
       Editor/
       Runtime/
-\`\`\`
+```
 
 ## Development direction
 
